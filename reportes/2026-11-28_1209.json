@@ -1,0 +1,41 @@
+{
+    "generado":  "2026-11-28T12:09:50",
+    "total":  5,
+    "productos":  [
+                      {
+                          "n":  1,
+                          "codigo":  "043426",
+                          "producto":  "UNIDAD SSD USB-C 2TB BIWIN PD2000 BLACK",
+                          "fecha":  "2026-11-28T12:04:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  2,
+                          "codigo":  "043424",
+                          "producto":  "UNIDAD SSD USB-C 1TB BIWIN PD2000 PURPURE",
+                          "fecha":  "2026-11-28T12:04:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  3,
+                          "codigo":  "043423",
+                          "producto":  "UNIDAD SSD USB-C 1TB BIWIN PD2000 LIGHT GOLD",
+                          "fecha":  "2026-11-28T12:04:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  4,
+                          "codigo":  "043422",
+                          "producto":  "UNIDAD SSD USB-C 1TB BIWIN PD2000 BLUE",
+                          "fecha":  "2026-11-28T12:04:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  5,
+                          "codigo":  "043425",
+                          "producto":  "UNIDAD SSD USB-C 1TB BIWIN PD2000 BLACK",
+                          "fecha":  "2026-11-28T12:04:00",
+                          "observacion":  ""
+                      }
+                  ]
+}
