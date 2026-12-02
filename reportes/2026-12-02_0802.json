@@ -1,0 +1,48 @@
+{
+    "generado":  "2026-12-02T08:02:24",
+    "total":  6,
+    "productos":  [
+                      {
+                          "n":  1,
+                          "codigo":  "043445",
+                          "producto":  "TECLADO Gaming LOGITECH G316 X 75 RGB WHITE",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  2,
+                          "codigo":  "043444",
+                          "producto":  "TECLADO Gaming LOGITECH G316 X 75 RGB BLACK",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  3,
+                          "codigo":  "043443",
+                          "producto":  "MOUSE Gaming LOGITECH G PRO X3 SUPERSTRIKE 48K DPI",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  4,
+                          "codigo":  "043442",
+                          "producto":  "AURICULAR Gaming LOGITECH G PRO X 3 LIGHTSPEED",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  5,
+                          "codigo":  "043441",
+                          "producto":  "AURICULAR Gaming LOGITECH G PRO X 3 LIGHTSPEED",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  6,
+                          "codigo":  "043446",
+                          "producto":  "AURICULAR Gaming ASTRO A50 X LIGHTSPEED RED",
+                          "fecha":  "2026-12-02T05:40:00",
+                          "observacion":  ""
+                      }
+                  ]
+}
