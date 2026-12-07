@@ -1,19 +1,12 @@
 {
-    "generado":  "2026-12-02T14:35:59",
-    "total":  2,
+    "generado":  "2026-12-07T16:00:42",
+    "total":  1,
     "productos":  [
                       {
                           "n":  1,
-                          "codigo":  "043448",
-                          "producto":  "MONITOR 24 MPQ M024100 iPS FHD 100Hz",
-                          "fecha":  "2026-12-02T12:04:00",
-                          "observacion":  ""
-                      },
-                      {
-                          "n":  2,
-                          "codigo":  "043449",
-                          "producto":  "PC All in One Intel N95 CBX EPOS 6520 8|128|15",
-                          "fecha":  "2026-12-02T12:04:00",
+                          "codigo":  "043480",
+                          "producto":  "LAPTOP Core i5-13450HX LENOVO LOQ 15IRX9 Gaming",
+                          "fecha":  "2026-12-07T15:56:00",
                           "observacion":  ""
                       }
                   ]
