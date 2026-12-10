@@ -1,12 +1,40 @@
 {
-    "generado":  "2026-12-07T16:00:42",
-    "total":  1,
+    "generado":  "2026-12-10T12:06:13",
+    "total":  5,
     "productos":  [
                       {
                           "n":  1,
-                          "codigo":  "043480",
-                          "producto":  "LAPTOP Core i5-13450HX LENOVO LOQ 15IRX9 Gaming",
-                          "fecha":  "2026-12-07T15:56:00",
+                          "codigo":  "043481",
+                          "producto":  "UPS 700VA(375W) CDP LI-708i Bateria de litio",
+                          "fecha":  "2026-12-10T12:03:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  2,
+                          "codigo":  "043477",
+                          "producto":  "MONITOR 34 MSI PRO MP341CQW E12 UWQHD 120HZ WHITE",
+                          "fecha":  "2026-12-07T07:03:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  3,
+                          "codigo":  "043476",
+                          "producto":  "MONITOR 34 MSI PRO MP341CQ E12 UWQHD 120HZ BLACK",
+                          "fecha":  "2026-12-07T07:03:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  4,
+                          "codigo":  "043478",
+                          "producto":  "GEFORCE RTX 5060 8GB 128 bit GIGABYTE WINDFORCE MA",
+                          "fecha":  "2026-12-07T07:03:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  5,
+                          "codigo":  "043479",
+                          "producto":  "GEFORCE RTX 5060 8GB 128 bit GIGABYTE GAMING OCV2",
+                          "fecha":  "2026-12-07T07:03:00",
                           "observacion":  ""
                       }
                   ]
