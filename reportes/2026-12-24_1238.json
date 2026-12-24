@@ -1,0 +1,41 @@
+{
+    "generado":  "2026-12-24T12:38:34",
+    "total":  5,
+    "productos":  [
+                      {
+                          "n":  1,
+                          "codigo":  "043669",
+                          "producto":  "LECTOR CODIGO BARRAS MPQ LA15 1D USB Laser",
+                          "fecha":  "2026-12-23T12:19:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  2,
+                          "codigo":  "043667",
+                          "producto":  "LECTOR CODIGO BARRAS MPQ 2087 1D|2D USB",
+                          "fecha":  "2026-12-23T12:19:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  3,
+                          "codigo":  "043670",
+                          "producto":  "Docking Station USB-C DELCOM 4K HUB 11-IN-1",
+                          "fecha":  "2026-12-23T12:19:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  4,
+                          "codigo":  "043628",
+                          "producto":  "SWITCH Administrable 16pt Omada SG3218XP-M2 2SFP+",
+                          "fecha":  "2026-12-23T08:12:00",
+                          "observacion":  ""
+                      },
+                      {
+                          "n":  5,
+                          "codigo":  "043633",
+                          "producto":  "ROUTER de Viaje TP-LINK TL-WR1512X AX1500 WiFi6",
+                          "fecha":  "2026-12-23T08:12:00",
+                          "observacion":  ""
+                      }
+                  ]
+}
