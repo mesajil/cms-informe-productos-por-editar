@@ -1,7 +1,20 @@
 {
-    "generado":  "2026-12-26T12:16:40",
-    "total":  0,
+    "generado":  "2026-12-30T12:15:01",
+    "total":  2,
     "productos":  [
-
+                      {
+                          "n":  1,
+                          "codigo":  "043684",
+                          "producto":  "Obsequio - MOCHILA 14|15.6 Teros TE-9053OB",
+                          "fecha":  "2026-12-30T12:12:00",
+                          "observacion":  "Producto tipo obsequio"
+                      },
+                      {
+                          "n":  2,
+                          "codigo":  "043683",
+                          "producto":  "Obsequio - POWER BANK TEROS TE-7060GY 10000mAh",
+                          "fecha":  "2026-12-30T12:12:00",
+                          "observacion":  "Producto tipo obsequio"
+                      }
                   ]
 }
